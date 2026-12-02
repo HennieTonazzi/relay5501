@@ -1,0 +1,22 @@
+name: run
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: exec
+        run: python3 runner.py || true
+      - name: commit
+        run: |
+          git config user.name bot
+          git config user.email bot@example.com
+          git add -A
+          git commit -m "res" || true
+          git push || true
