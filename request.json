@@ -2,7 +2,15 @@
  "delay": 3.0,
  "requests": [
   {
-   "label": "A_same0",
+   "label": "S0_none",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "method": "GET",
+   "headers": {
+    "Accept": "application/json"
+   }
+  },
+  {
+   "label": "S0_full",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
@@ -15,20 +23,28 @@
    }
   },
   {
-   "label": "B_fresh0",
+   "label": "S0_fresh",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "a99b5b12-d955-41b7-aec1-89515bea9e6e",
+    "Device-ID": "07793a9d-b791-460c-bb64-e0e3b154da94",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:145841d4042ec11e05f6e774b16c7539:c6a16cc9-eaca-4195-b6f5-f0af1af988cd"
+    "X-MM-FP": "v1:e4dc557bece240aef9b604b2c0fca2dd:d88e301e-4e92-47d0-ab6f-d7ef0ff1a1ae"
    }
   },
   {
-   "label": "A_same1",
+   "label": "S1_none",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "method": "GET",
+   "headers": {
+    "Accept": "application/json"
+   }
+  },
+  {
+   "label": "S1_full",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
@@ -41,20 +57,28 @@
    }
   },
   {
-   "label": "B_fresh1",
+   "label": "S1_fresh",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "635d0edc-d9c0-45e1-b56d-0a1de4fafab6",
+    "Device-ID": "783447ab-c38a-4d28-8a53-f57573eea07a",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:fe46819764f1970b5682ddfc0bce2f7a:ef0cd2bd-c51f-42ec-a506-dab77676f687"
+    "X-MM-FP": "v1:405cef0cd7bd20595ab68a58e6b26adf:b82aac71-9f53-4da7-b010-290ba088a074"
    }
   },
   {
-   "label": "A_same2",
+   "label": "S2_none",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "method": "GET",
+   "headers": {
+    "Accept": "application/json"
+   }
+  },
+  {
+   "label": "S2_full",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
@@ -67,20 +91,28 @@
    }
   },
   {
-   "label": "B_fresh2",
+   "label": "S2_fresh",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "7ca0f540-c7b3-4fa6-9e4b-89609ba1b97f",
+    "Device-ID": "4ef4ddc6-d2f9-45a1-91af-61b816084623",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:df3c97138b60737883beafc25ba032e4:5a47b477-a705-42b4-8304-fc2d27730e88"
+    "X-MM-FP": "v1:f6648756c0533da8145de9224727dcca:d3c9f1b6-65d6-4903-bf3b-a3b010ce263c"
    }
   },
   {
-   "label": "A_same3",
+   "label": "S3_none",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "method": "GET",
+   "headers": {
+    "Accept": "application/json"
+   }
+  },
+  {
+   "label": "S3_full",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
@@ -93,20 +125,28 @@
    }
   },
   {
-   "label": "B_fresh3",
+   "label": "S3_fresh",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "56d8c841-0162-4db7-a6fa-19fa8494417e",
+    "Device-ID": "c5e8d23a-01ff-4e57-a8c1-285da573b539",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:525f47cc74fce921e50bedea9f7aaae7:4efec9d0-68b7-4f1e-bc1a-f67254d6b73c"
+    "X-MM-FP": "v1:5824160b6493fb46e59ced24b45ac112:82bdb253-fcc7-4b39-8555-3bbc798351f4"
    }
   },
   {
-   "label": "A_same4",
+   "label": "S4_none",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "method": "GET",
+   "headers": {
+    "Accept": "application/json"
+   }
+  },
+  {
+   "label": "S4_full",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
@@ -119,20 +159,28 @@
    }
   },
   {
-   "label": "B_fresh4",
+   "label": "S4_fresh",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "38ed4207-bfab-4be2-beed-0d50016790a4",
+    "Device-ID": "237da734-36e5-47b8-983c-562c4ee5d793",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:abfccdb1509f21f597dac154845db0c6:494ef2d5-2831-4850-bcf3-d9f0f7c3b2fb"
+    "X-MM-FP": "v1:f041d647da37d62d53652199d958a731:5f76cafb-ce75-4cad-9cff-aae132bc9213"
    }
   },
   {
-   "label": "A_same5",
+   "label": "S5_none",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "method": "GET",
+   "headers": {
+    "Accept": "application/json"
+   }
+  },
+  {
+   "label": "S5_full",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
@@ -145,129 +193,133 @@
    }
   },
   {
-   "label": "B_fresh5",
+   "label": "S5_fresh",
    "url": "https://max-api.maicoin.com/api/mobile/tickers",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "0b4acd95-176d-4f83-a6e7-b120522a678f",
+    "Device-ID": "d5c7001f-abd8-49d5-85be-989d04851365",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:68c3bed7b4dac0dbe92c38877866fb6c:55ff1b1e-dc92-4e8b-938c-649b103dfb89"
+    "X-MM-FP": "v1:de15f05cf37b10b5722d1c799c5eb4d1:42b0010a-a374-41ba-a062-b4c627f3b59c"
    }
   },
   {
-   "label": "A_same6",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "label": "Ttickers_",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers/",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "3f0b7a1e-5c62-4f1f-9a41-2f5d7c9b8e10",
-    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
-    "X-MM-FP": "v1:8d1c0f2b4a6e7d9c5b3a1f0e2d4c6b8a:b21f3a45-6c7d-4e8f-9a0b-c1d2e3f4a5b6",
-    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
-    "Accept": "application/json"
-   }
-  },
-  {
-   "label": "B_fresh6",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
-   "method": "GET",
-   "headers": {
-    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "62fe166b-d6d5-4161-b14b-06683285e7d9",
+    "Device-ID": "894b570a-bb76-4165-abd0-b4b67e8500c9",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:8bd5da78c2410ee4bcda436d67597ab8:5da535c6-2302-4bea-930f-2069a1ea4145"
+    "X-MM-FP": "v1:1cbbe0013ff8140a19ea0e54cadb5e36:798c61ed-58fa-4ae6-b5d5-35e36d711cf4"
    }
   },
   {
-   "label": "A_same7",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "label": "Ttickers_marketbtcusdt",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers?market=btcusdt",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "3f0b7a1e-5c62-4f1f-9a41-2f5d7c9b8e10",
-    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
-    "X-MM-FP": "v1:8d1c0f2b4a6e7d9c5b3a1f0e2d4c6b8a:b21f3a45-6c7d-4e8f-9a0b-c1d2e3f4a5b6",
-    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
-    "Accept": "application/json"
-   }
-  },
-  {
-   "label": "B_fresh7",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
-   "method": "GET",
-   "headers": {
-    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "b0f91373-ccd0-434f-b1f7-21ba8963896e",
+    "Device-ID": "d5056c13-9187-44b7-816b-34121f73eb60",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
     "Accept": "application/json",
-    "X-MM-FP": "v1:62f6b77a693d95917e393d07f2d83fb3:77b24c6d-9f79-45b9-8431-f840f1bfaf58"
+    "X-MM-FP": "v1:ce1a60a25f9bd7595f1cdf68b30c5143:cce6ed89-5db5-4f66-bdf7-2a8900e35f7b"
    }
   },
   {
-   "label": "C_none",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
-   "method": "GET",
-   "headers": {
-    "Accept": "application/json"
-   }
-  },
-  {
-   "label": "C_none2",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
-   "method": "GET",
-   "headers": {
-    "Accept": "application/json"
-   }
-  },
-  {
-   "label": "D_nofp",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "label": "Tv2_tickers",
+   "url": "https://max-api.maicoin.com/api/mobile/v2/tickers",
    "method": "GET",
    "headers": {
     "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "Device-ID": "3f0b7a1e-5c62-4f1f-9a41-2f5d7c9b8e10",
+    "Device-ID": "363e677f-40e1-4417-bd11-9e8176efc4a1",
     "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
     "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
-    "Accept": "application/json"
-   }
-  },
-  {
-   "label": "D_nodev",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
-   "method": "GET",
-   "headers": {
-    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
-    "X-MM-FP": "v1:8d1c0f2b4a6e7d9c5b3a1f0e2d4c6b8a:b21f3a45-6c7d-4e8f-9a0b-c1d2e3f4a5b6",
-    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
-    "Accept": "application/json"
-   }
-  },
-  {
-   "label": "D_nocid",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
-   "method": "GET",
-   "headers": {
-    "Device-ID": "3f0b7a1e-5c62-4f1f-9a41-2f5d7c9b8e10",
-    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
-    "X-MM-FP": "v1:8d1c0f2b4a6e7d9c5b3a1f0e2d4c6b8a:b21f3a45-6c7d-4e8f-9a0b-c1d2e3f4a5b6",
-    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
-    "Accept": "application/json"
-   }
-  },
-  {
-   "label": "D_cidonly",
-   "url": "https://max-api.maicoin.com/api/mobile/tickers",
-   "method": "GET",
-   "headers": {
-    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
     "Accept": "application/json",
-    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176"
+    "X-MM-FP": "v1:d3ac218f3c1b25ed2336f33001517ab4:5d3e3145-3c13-452c-9466-b86d2e506b9b"
+   }
+  },
+  {
+   "label": "Ttickers_currencytwd",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers?currency=twd",
+   "method": "GET",
+   "headers": {
+    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
+    "Device-ID": "fab6e249-57ce-4b14-adc0-383b0fcc04fc",
+    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
+    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
+    "Accept": "application/json",
+    "X-MM-FP": "v1:26a4cae17f560554023ccad1c0de46ff:94435b5a-ccc2-4b58-95ac-a4f0f8c7e64f"
+   }
+  },
+  {
+   "label": "Ttickers_marketsbtcusdt",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers?markets[]=btcusdt",
+   "method": "GET",
+   "headers": {
+    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
+    "Device-ID": "6cd91657-4ff2-444b-ba56-3e002d249715",
+    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
+    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
+    "Accept": "application/json",
+    "X-MM-FP": "v1:3c9f6d2efc057c0ae60f5517ab434cbf:c09a7334-eb41-49a7-a0b8-71b062a823e2"
+   }
+  },
+  {
+   "label": "Ttickers_limit1",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers?limit=1",
+   "method": "GET",
+   "headers": {
+    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
+    "Device-ID": "26c5d45d-67af-445e-8018-d68642e7bbac",
+    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
+    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
+    "Accept": "application/json",
+    "X-MM-FP": "v1:d5b25a768eb7c0ef01fd9627e6c193de:1ffa63f6-548b-4f62-9091-dadaf173db31"
+   }
+  },
+  {
+   "label": "U_api_v3_tickers",
+   "url": "https://max-api.maicoin.com/api/v3/tickers",
+   "method": "GET",
+   "headers": {
+    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
+    "Device-ID": "eefc7369-cd24-43d9-8a7b-91aa0ca0b866",
+    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
+    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
+    "Accept": "application/json",
+    "X-MM-FP": "v1:f7f66141b1445c705c2aeb2d6deca41e:577c23a3-8893-407a-bc2a-44d11fd3413c"
+   }
+  },
+  {
+   "label": "U_api_v2_tickers",
+   "url": "https://max-api.maicoin.com/api/v2/tickers",
+   "method": "GET",
+   "headers": {
+    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
+    "Device-ID": "0d15598a-7817-4fd8-ba97-0093c423cfaa",
+    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
+    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
+    "Accept": "application/json",
+    "X-MM-FP": "v1:d50b4fbb527a82fa4787d870814215db:3a4f643f-b3bc-4ea2-b40f-d64620d18b89"
+   }
+  },
+  {
+   "label": "U_api_v3_timestamp",
+   "url": "https://max-api.maicoin.com/api/v3/timestamp",
+   "method": "GET",
+   "headers": {
+    "Client-ID": "ca64e9692cf172dcc149dc9148a28118c1ee2b831abcf08bf6cf0cef26bb6f8d",
+    "Device-ID": "a076ddc2-ef28-403f-827f-7a775c406ac1",
+    "Device-Info": "eyJvcyI6IkFuZHJvaWQiLCJvc192ZXJzaW9uIjoiMzMiLCJkZXZpY2VfbW9kZWwiOiJQaXhlbCA2IiwiYXBwX3ZlcnNpb24iOiIxNi4wLjEifQ==",
+    "User-Agent": "MAXApp/16.0.1 (Android 13; Pixel 6) v23060176",
+    "Accept": "application/json",
+    "X-MM-FP": "v1:fa73fb9d8cf555a3fc4517ba1ac0a873:8ef1c3ac-261f-4645-b53f-0d72e682704c"
    }
   }
  ]
