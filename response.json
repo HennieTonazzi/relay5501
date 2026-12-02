@@ -1,903 +1,1058 @@
 {
  "results": [
   {
-   "label": "A_none_timestamp",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/timestamp",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1022ea-185384bb0b0e340673eec32b",
-    "x-runtime": "0.002290",
-    "vary": "Origin",
-    "CF-RAY": "a63ad1d339bf2734-SJC"
-   },
-   "body": "{\"timestamp\":1796219626}",
-   "body_len": 24
-  },
-  {
-   "label": "A_none_currencies",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/currencies",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "Vary": "Accept-Encoding",
-    "vary": "Accept-Encoding",
-    "x-request-id": "1-6b1022ef-69757efe3b617d66628f4d1e",
-    "x-runtime": "0.006787",
-    "CF-RAY": "a63ad1f80f48169e-SJC"
-   },
-   "body": "[{\"currency\":\"twd\",\"type\":\"fiat\",\"precision\":0,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":0,\"id\":\"twd\",\"network_protocol\":\"fiat\",\"network_congested\":false,\"deposit_confirmations\":0,\"withdrawal_fee\":30,\"min_withdrawal_amount\":100.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"btc\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"0.001\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"btc\",\"network_protocol\":\"bitcoin\",\"network_congested\":false,\"deposit_confirmations\":3,\"withdrawal_fee\":0.00002,\"min_withdrawal_amount\":0.00004,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c\",\"precision\":8,\"id\":\"bscbtc\",\"network_protocol\":\"bsc-bep20\",\"network_congested\":false,\"deposit_confirmations\":15,\"withdrawal_fee\":0.000001,\"min_withdrawal_amount\":0.00004,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"eth\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"0.01\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"eth\",\"network_protocol\":\"ethereum\",\"network_congested\":false,\"deposit_confirmations\":64,\"withdrawal_fee\":0.00007,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0x2170ed0880ac9a755fd29b2688956bd959f933f8\",\"precision\":8,\"id\":\"bsceth\",\"network_protocol\":\"bsc-bep20\",\"network_congested\":false,\"deposit_confirmations\":15,\"withdrawal_fee\":0.000004,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":null,\"precision\":8,\"id\":\"arbeth\",\"network_protocol\":\"arbitrum\",\"network_congested\":false,\"deposit_confirmations\":3360,\"withdrawal_fee\":0.000021,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":{\"stake_flag\":true,\"unstake_flag\":true}},{\"currency\":\"ltc\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":false,\"m_wallet_mortgageable\":false,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"ltc\",\"network_protocol\":\"litecoin\",\"network_congested\":false,\"deposit_confirmations\":3,\"withdrawal_fee\":0.00011,\"min_withdrawal_amount\":0.00022,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"bch\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":false,\"m_wallet_mortgageable\":false,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"bch\",\"network_protocol\":\"bitcoincash\",\"network_congested\":false,\"deposit_confirmations\":12,\"withdrawal_fee\":0.00021,\"min_withdrawal_amount\":0.00042,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"usdt\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"10.0\",\"networks\":[{\"token_contract_address\":\"0xdAC17F958D2ee523a2206206994597C13D831ec7\",\"precision\":6,\"id\":\"usdt\",\"network_protocol\":\"ethereum-erc20\",\"network_congested\":false,\"deposit_confirmations\":64,\"withdrawal_fee\":0.4,\"min_withdrawal_amount\":6.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t\",\"precision\":6,\"id\":\"trc20usdt\",\"network_protocol\":\"tron-trc20\",\"network_congested\":false,\"deposit_confirmations\":20,\"withdrawal_fee\":3.0,\"min_withdrawal_amount\":6.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0xc2132d05d31c914a87c6611c10748aeb04b58e8f\",\"pre",
-   "body_len": 29393
-  },
-  {
-   "label": "A_none_markets",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/markets",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "Vary": "Accept-Encoding",
-    "vary": "Accept-Encoding",
-    "x-request-id": "1-6b1022f4-5f0da3df127b0beb621cc2bc",
-    "x-runtime": "0.006986",
-    "CF-RAY": "a63ad2194f930975-SJC"
-   },
-   "body": "[{\"id\":\"maxtwd\",\"status\":\"active\",\"base_unit\":\"max\",\"base_unit_precision\":2,\"min_base_amount\":42.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":4,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"btctwd\",\"status\":\"active\",\"base_unit\":\"btc\",\"base_unit_precision\":8,\"min_base_amount\":0.0001,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ethtwd\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":6,\"min_base_amount\":0.004,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ltctwd\",\"status\":\"active\",\"base_unit\":\"ltc\",\"base_unit_precision\":4,\"min_base_amount\":0.19,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"bchtwd\",\"status\":\"active\",\"base_unit\":\"bch\",\"base_unit_precision\":6,\"min_base_amount\":0.04,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"usdttwd\",\"status\":\"active\",\"base_unit\":\"usdt\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ethbtc\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":4,\"min_base_amount\":0.004,\"quote_unit\":\"btc\",\"quote_unit_precision\":6,\"min_quote_amount\":0.0001,\"m_wallet_supported\":true},{\"id\":\"maxusdt\",\"status\":\"active\",\"base_unit\":\"max\",\"base_unit_precision\":2,\"min_base_amount\":42.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":4,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"btcusdt\",\"status\":\"active\",\"base_unit\":\"btc\",\"base_unit_precision\":6,\"min_base_amount\":0.0001,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":true},{\"id\":\"ethusdt\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":5,\"min_base_amount\":0.004,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":true},{\"id\":\"bchusdt\",\"status\":\"active\",\"base_unit\":\"bch\",\"base_unit_precision\":5,\"min_base_amount\":0.04,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"ltcusdt\",\"status\":\"active\",\"base_unit\":\"ltc\",\"base_unit_precision\":5,\"min_base_amount\":0.19,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"xrptwd\",\"status\":\"active\",\"base_unit\":\"xrp\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"xrpusdt\",\"status\":\"active\",\"base_unit\":\"xrp\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":5,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"usdctwd\",\"status\":\"active\",\"base_unit\":\"usdc\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"linktwd\",\"status\":\"active\",\"base_unit\":\"link\",\"base_unit_precision\":2,\"min_base_amount\":0.9,\"quote_unit\":\"twd\",\"quote_unit_precision\":2,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"comptwd\",\"status\":\"active\",\"base_unit\":\"comp\",\"base_unit_precision\":3,\"min_base_amount\":0.4,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"paxgtwd\",\"status\":\"active\",\"base_unit\":\"paxg\",\"base_unit_precision\":5,\"min_base_amount\":0.0021,\"quote_unit\":\"twd\",\"quote_unit_precision\":0,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"sandusdt\",\"status\":\"active\",\"base_unit\":\"sand\",\"base_unit_precision\":1,\"min_base_amount\":230.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":5,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"usdcusdt\",\"status\":\"active\",\"base_unit\":\"usdc\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":4,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"linkusdt\",\"status\":\"active\",\"base_unit\":\"link\",\"base_unit_precision\":2,\"min_base",
-   "body_len": 18443
-  },
-  {
-   "label": "A_none_tickers",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/tickers",
-   "status": 400,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1022fa-4b595453471b17ef2ba180e3",
-    "x-runtime": "0.003086",
-    "vary": "Origin",
-    "CF-RAY": "a63ad23a0dd02734-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":1001,\"message\":\"markets is missing\"}}",
-   "body_len": 70
-  },
-  {
-   "label": "A_none_wallet_m_markets",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/wallet/m/markets",
-   "status": 404,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1022ff-141a46095e99565e0cbb09f7",
-    "x-runtime": "0.003149",
-    "vary": "Origin",
-    "CF-RAY": "a63ad25e99a09e4d-SJC"
-   },
-   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
-   "body_len": 53
-  },
-  {
-   "label": "A_none_wallet_m_limits",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/wallet/m/limits",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102305-38892f156b8e359e1493b42c",
-    "x-runtime": "0.002250",
-    "vary": "Origin",
-    "CF-RAY": "a63ad27fc8f52734-SJC"
-   },
-   "body": "{\"btc\":\"1.62001287\",\"eth\":\"227.62816269\",\"usdt\":\"1997962.5666495\",\"link\":\"0.0\",\"doge\":\"0.0\",\"ltc\":\"0.0\"}",
-   "body_len": 104
-  },
-  {
-   "label": "A_none_info",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/info",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10230a-78f5170f75ad51d13d96bd4e",
-    "x-runtime": "0.005037",
-    "vary": "Origin",
-    "CF-RAY": "a63ad2a10b039e4d-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "A_none_deposit_address",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/deposit_address",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10230f-2d501b3d66c79adc576c88af",
-    "x-runtime": "0.004206",
-    "vary": "Origin",
-    "CF-RAY": "a63ad2c198ec169e-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "B_prod_timestamp",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/timestamp",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102314-6f42419a4df671455bf8e688",
-    "x-runtime": "0.001688",
-    "vary": "Origin",
-    "CF-RAY": "a63ad2e23d692734-SJC"
-   },
-   "body": "{\"timestamp\":1796219668}",
-   "body_len": 24
-  },
-  {
-   "label": "B_prod_currencies",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/currencies",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "Vary": "Accept-Encoding",
-    "vary": "Accept-Encoding",
-    "x-request-id": "1-6b10231a-5a75851715a8af7b49a667b8",
-    "x-runtime": "0.006962",
-    "CF-RAY": "a63ad3032f239e4d-SJC"
-   },
-   "body": "[{\"currency\":\"twd\",\"type\":\"fiat\",\"precision\":0,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":0,\"id\":\"twd\",\"network_protocol\":\"fiat\",\"network_congested\":false,\"deposit_confirmations\":0,\"withdrawal_fee\":30,\"min_withdrawal_amount\":100.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"btc\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"0.001\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"btc\",\"network_protocol\":\"bitcoin\",\"network_congested\":false,\"deposit_confirmations\":3,\"withdrawal_fee\":0.00002,\"min_withdrawal_amount\":0.00004,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c\",\"precision\":8,\"id\":\"bscbtc\",\"network_protocol\":\"bsc-bep20\",\"network_congested\":false,\"deposit_confirmations\":15,\"withdrawal_fee\":0.000001,\"min_withdrawal_amount\":0.00004,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"eth\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"0.01\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"eth\",\"network_protocol\":\"ethereum\",\"network_congested\":false,\"deposit_confirmations\":64,\"withdrawal_fee\":0.00007,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0x2170ed0880ac9a755fd29b2688956bd959f933f8\",\"precision\":8,\"id\":\"bsceth\",\"network_protocol\":\"bsc-bep20\",\"network_congested\":false,\"deposit_confirmations\":15,\"withdrawal_fee\":0.000004,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":null,\"precision\":8,\"id\":\"arbeth\",\"network_protocol\":\"arbitrum\",\"network_congested\":false,\"deposit_confirmations\":3360,\"withdrawal_fee\":0.000021,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":{\"stake_flag\":true,\"unstake_flag\":true}},{\"currency\":\"ltc\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":false,\"m_wallet_mortgageable\":false,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"ltc\",\"network_protocol\":\"litecoin\",\"network_congested\":false,\"deposit_confirmations\":3,\"withdrawal_fee\":0.00011,\"min_withdrawal_amount\":0.00022,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"bch\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":false,\"m_wallet_mortgageable\":false,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"bch\",\"network_protocol\":\"bitcoincash\",\"network_congested\":false,\"deposit_confirmations\":12,\"withdrawal_fee\":0.00021,\"min_withdrawal_amount\":0.00042,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"usdt\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"10.0\",\"networks\":[{\"token_contract_address\":\"0xdAC17F958D2ee523a2206206994597C13D831ec7\",\"precision\":6,\"id\":\"usdt\",\"network_protocol\":\"ethereum-erc20\",\"network_congested\":false,\"deposit_confirmations\":64,\"withdrawal_fee\":0.4,\"min_withdrawal_amount\":6.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t\",\"precision\":6,\"id\":\"trc20usdt\",\"network_protocol\":\"tron-trc20\",\"network_congested\":false,\"deposit_confirmations\":20,\"withdrawal_fee\":3.0,\"min_withdrawal_amount\":6.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0xc2132d05d31c914a87c6611c10748aeb04b58e8f\",\"pre",
-   "body_len": 29393
-  },
-  {
-   "label": "B_prod_markets",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/markets",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "Vary": "Accept-Encoding",
-    "vary": "Accept-Encoding",
-    "x-request-id": "1-6b10231f-69ee041b69a022ee1d3dec66",
-    "x-runtime": "0.005800",
-    "CF-RAY": "a63ad3242d6b2734-SJC"
-   },
-   "body": "[{\"id\":\"maxtwd\",\"status\":\"active\",\"base_unit\":\"max\",\"base_unit_precision\":2,\"min_base_amount\":42.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":4,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"btctwd\",\"status\":\"active\",\"base_unit\":\"btc\",\"base_unit_precision\":8,\"min_base_amount\":0.0001,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ethtwd\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":6,\"min_base_amount\":0.004,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ltctwd\",\"status\":\"active\",\"base_unit\":\"ltc\",\"base_unit_precision\":4,\"min_base_amount\":0.19,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"bchtwd\",\"status\":\"active\",\"base_unit\":\"bch\",\"base_unit_precision\":6,\"min_base_amount\":0.04,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"usdttwd\",\"status\":\"active\",\"base_unit\":\"usdt\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ethbtc\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":4,\"min_base_amount\":0.004,\"quote_unit\":\"btc\",\"quote_unit_precision\":6,\"min_quote_amount\":0.0001,\"m_wallet_supported\":true},{\"id\":\"maxusdt\",\"status\":\"active\",\"base_unit\":\"max\",\"base_unit_precision\":2,\"min_base_amount\":42.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":4,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"btcusdt\",\"status\":\"active\",\"base_unit\":\"btc\",\"base_unit_precision\":6,\"min_base_amount\":0.0001,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":true},{\"id\":\"ethusdt\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":5,\"min_base_amount\":0.004,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":true},{\"id\":\"bchusdt\",\"status\":\"active\",\"base_unit\":\"bch\",\"base_unit_precision\":5,\"min_base_amount\":0.04,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"ltcusdt\",\"status\":\"active\",\"base_unit\":\"ltc\",\"base_unit_precision\":5,\"min_base_amount\":0.19,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"xrptwd\",\"status\":\"active\",\"base_unit\":\"xrp\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"xrpusdt\",\"status\":\"active\",\"base_unit\":\"xrp\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":5,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"usdctwd\",\"status\":\"active\",\"base_unit\":\"usdc\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"linktwd\",\"status\":\"active\",\"base_unit\":\"link\",\"base_unit_precision\":2,\"min_base_amount\":0.9,\"quote_unit\":\"twd\",\"quote_unit_precision\":2,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"comptwd\",\"status\":\"active\",\"base_unit\":\"comp\",\"base_unit_precision\":3,\"min_base_amount\":0.4,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"paxgtwd\",\"status\":\"active\",\"base_unit\":\"paxg\",\"base_unit_precision\":5,\"min_base_amount\":0.0021,\"quote_unit\":\"twd\",\"quote_unit_precision\":0,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"sandusdt\",\"status\":\"active\",\"base_unit\":\"sand\",\"base_unit_precision\":1,\"min_base_amount\":230.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":5,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"usdcusdt\",\"status\":\"active\",\"base_unit\":\"usdc\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":4,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"linkusdt\",\"status\":\"active\",\"base_unit\":\"link\",\"base_unit_precision\":2,\"min_base",
-   "body_len": 18443
-  },
-  {
-   "label": "B_prod_tickers",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/tickers",
-   "status": 400,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102324-45813f541a3aeec6520eef2d",
-    "x-runtime": "0.003497",
-    "vary": "Origin",
-    "CF-RAY": "a63ad344df269e4d-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":1001,\"message\":\"markets is missing\"}}",
-   "body_len": 70
-  },
-  {
-   "label": "B_prod_wallet_m_markets",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/wallet/m/markets",
-   "status": 404,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10232a-6aff1f6c605d626a5f37b196",
-    "x-runtime": "0.004145",
-    "vary": "Origin",
-    "CF-RAY": "a63ad365bcf82734-SJC"
-   },
-   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
-   "body_len": 53
-  },
-  {
-   "label": "B_prod_wallet_m_limits",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/wallet/m/limits",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10232f-615fddf07b11a8ca71f7c20b",
-    "x-runtime": "0.003907",
-    "vary": "Origin",
-    "CF-RAY": "a63ad386c96d169e-SJC"
-   },
-   "body": "{\"btc\":\"1.62001287\",\"eth\":\"227.62816269\",\"usdt\":\"1997962.5666495\",\"link\":\"0.0\",\"doge\":\"0.0\",\"ltc\":\"0.0\"}",
-   "body_len": 104
-  },
-  {
-   "label": "B_prod_info",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/info",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102334-7dfe00c40802fc317f1ef02c",
-    "x-runtime": "0.003601",
-    "vary": "Origin",
-    "CF-RAY": "a63ad3a7ce5f0975-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "B_prod_deposit_address",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/deposit_address",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102339-3ce44a895ed1a18f1f8834b3",
-    "x-runtime": "0.004133",
-    "vary": "Origin",
-    "CF-RAY": "a63ad3c86b75169e-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "C_old_timestamp",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/timestamp",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10233f-095865da2da2f7470cb62c76",
-    "x-runtime": "0.001404",
-    "vary": "Origin",
-    "CF-RAY": "a63ad3e95c081a79-SJC"
-   },
-   "body": "{\"timestamp\":1796219711}",
-   "body_len": 24
-  },
-  {
-   "label": "C_old_currencies",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/currencies",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "Vary": "Accept-Encoding",
-    "vary": "Accept-Encoding",
-    "x-request-id": "1-6b102344-7e1b774e7eead8fd1de06b19",
-    "x-runtime": "0.006868",
-    "CF-RAY": "a63ad40a69db2734-SJC"
-   },
-   "body": "[{\"currency\":\"twd\",\"type\":\"fiat\",\"precision\":0,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":0,\"id\":\"twd\",\"network_protocol\":\"fiat\",\"network_congested\":false,\"deposit_confirmations\":0,\"withdrawal_fee\":30,\"min_withdrawal_amount\":100.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"btc\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"0.001\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"btc\",\"network_protocol\":\"bitcoin\",\"network_congested\":false,\"deposit_confirmations\":3,\"withdrawal_fee\":0.00002,\"min_withdrawal_amount\":0.00004,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c\",\"precision\":8,\"id\":\"bscbtc\",\"network_protocol\":\"bsc-bep20\",\"network_congested\":false,\"deposit_confirmations\":15,\"withdrawal_fee\":0.000001,\"min_withdrawal_amount\":0.00004,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"eth\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"0.01\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"eth\",\"network_protocol\":\"ethereum\",\"network_congested\":false,\"deposit_confirmations\":64,\"withdrawal_fee\":0.00007,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0x2170ed0880ac9a755fd29b2688956bd959f933f8\",\"precision\":8,\"id\":\"bsceth\",\"network_protocol\":\"bsc-bep20\",\"network_congested\":false,\"deposit_confirmations\":15,\"withdrawal_fee\":0.000004,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":null,\"precision\":8,\"id\":\"arbeth\",\"network_protocol\":\"arbitrum\",\"network_congested\":false,\"deposit_confirmations\":3360,\"withdrawal_fee\":0.000021,\"min_withdrawal_amount\":0.00014,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":{\"stake_flag\":true,\"unstake_flag\":true}},{\"currency\":\"ltc\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":false,\"m_wallet_mortgageable\":false,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"ltc\",\"network_protocol\":\"litecoin\",\"network_congested\":false,\"deposit_confirmations\":3,\"withdrawal_fee\":0.00011,\"min_withdrawal_amount\":0.00022,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"bch\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":false,\"m_wallet_mortgageable\":false,\"m_wallet_borrowable\":false,\"min_borrow_amount\":\"\",\"networks\":[{\"token_contract_address\":null,\"precision\":8,\"id\":\"bch\",\"network_protocol\":\"bitcoincash\",\"network_congested\":false,\"deposit_confirmations\":12,\"withdrawal_fee\":0.00021,\"min_withdrawal_amount\":0.00042,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false}],\"staking\":null},{\"currency\":\"usdt\",\"type\":\"crypto\",\"precision\":8,\"m_wallet_supported\":true,\"m_wallet_mortgageable\":true,\"m_wallet_borrowable\":true,\"min_borrow_amount\":\"10.0\",\"networks\":[{\"token_contract_address\":\"0xdAC17F958D2ee523a2206206994597C13D831ec7\",\"precision\":6,\"id\":\"usdt\",\"network_protocol\":\"ethereum-erc20\",\"network_congested\":false,\"deposit_confirmations\":64,\"withdrawal_fee\":0.4,\"min_withdrawal_amount\":6.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t\",\"precision\":6,\"id\":\"trc20usdt\",\"network_protocol\":\"tron-trc20\",\"network_congested\":false,\"deposit_confirmations\":20,\"withdrawal_fee\":3.0,\"min_withdrawal_amount\":6.0,\"withdrawal_enabled\":true,\"deposit_enabled\":true,\"need_memo\":false},{\"token_contract_address\":\"0xc2132d05d31c914a87c6611c10748aeb04b58e8f\",\"pre",
-   "body_len": 29393
-  },
-  {
-   "label": "C_old_markets",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/markets",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "Vary": "Accept-Encoding",
-    "vary": "Accept-Encoding",
-    "x-request-id": "1-6b10234a-66e6cd5c3300a1c648ec54bb",
-    "x-runtime": "0.007292",
-    "CF-RAY": "a63ad42b6e9115a0-SJC"
-   },
-   "body": "[{\"id\":\"maxtwd\",\"status\":\"active\",\"base_unit\":\"max\",\"base_unit_precision\":2,\"min_base_amount\":42.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":4,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"btctwd\",\"status\":\"active\",\"base_unit\":\"btc\",\"base_unit_precision\":8,\"min_base_amount\":0.0001,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ethtwd\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":6,\"min_base_amount\":0.004,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ltctwd\",\"status\":\"active\",\"base_unit\":\"ltc\",\"base_unit_precision\":4,\"min_base_amount\":0.19,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"bchtwd\",\"status\":\"active\",\"base_unit\":\"bch\",\"base_unit_precision\":6,\"min_base_amount\":0.04,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"usdttwd\",\"status\":\"active\",\"base_unit\":\"usdt\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":true},{\"id\":\"ethbtc\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":4,\"min_base_amount\":0.004,\"quote_unit\":\"btc\",\"quote_unit_precision\":6,\"min_quote_amount\":0.0001,\"m_wallet_supported\":true},{\"id\":\"maxusdt\",\"status\":\"active\",\"base_unit\":\"max\",\"base_unit_precision\":2,\"min_base_amount\":42.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":4,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"btcusdt\",\"status\":\"active\",\"base_unit\":\"btc\",\"base_unit_precision\":6,\"min_base_amount\":0.0001,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":true},{\"id\":\"ethusdt\",\"status\":\"active\",\"base_unit\":\"eth\",\"base_unit_precision\":5,\"min_base_amount\":0.004,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":true},{\"id\":\"bchusdt\",\"status\":\"active\",\"base_unit\":\"bch\",\"base_unit_precision\":5,\"min_base_amount\":0.04,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"ltcusdt\",\"status\":\"active\",\"base_unit\":\"ltc\",\"base_unit_precision\":5,\"min_base_amount\":0.19,\"quote_unit\":\"usdt\",\"quote_unit_precision\":2,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"xrptwd\",\"status\":\"active\",\"base_unit\":\"xrp\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"xrpusdt\",\"status\":\"active\",\"base_unit\":\"xrp\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":5,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"usdctwd\",\"status\":\"active\",\"base_unit\":\"usdc\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"twd\",\"quote_unit_precision\":3,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"linktwd\",\"status\":\"active\",\"base_unit\":\"link\",\"base_unit_precision\":2,\"min_base_amount\":0.9,\"quote_unit\":\"twd\",\"quote_unit_precision\":2,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"comptwd\",\"status\":\"active\",\"base_unit\":\"comp\",\"base_unit_precision\":3,\"min_base_amount\":0.4,\"quote_unit\":\"twd\",\"quote_unit_precision\":1,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"paxgtwd\",\"status\":\"active\",\"base_unit\":\"paxg\",\"base_unit_precision\":5,\"min_base_amount\":0.0021,\"quote_unit\":\"twd\",\"quote_unit_precision\":0,\"min_quote_amount\":250.0,\"m_wallet_supported\":false},{\"id\":\"sandusdt\",\"status\":\"active\",\"base_unit\":\"sand\",\"base_unit_precision\":1,\"min_base_amount\":230.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":5,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"usdcusdt\",\"status\":\"active\",\"base_unit\":\"usdc\",\"base_unit_precision\":2,\"min_base_amount\":8.0,\"quote_unit\":\"usdt\",\"quote_unit_precision\":4,\"min_quote_amount\":8.0,\"m_wallet_supported\":false},{\"id\":\"linkusdt\",\"status\":\"active\",\"base_unit\":\"link\",\"base_unit_precision\":2,\"min_base",
-   "body_len": 18443
-  },
-  {
-   "label": "C_old_tickers",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/tickers",
-   "status": 400,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10234f-454f0c5208f474376e977559",
-    "x-runtime": "0.003420",
-    "vary": "Origin",
-    "CF-RAY": "a63ad44f2d8f2734-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":1001,\"message\":\"markets is missing\"}}",
-   "body_len": 70
-  },
-  {
-   "label": "C_old_wallet_m_markets",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/wallet/m/markets",
-   "status": 404,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102354-41387d3f42a5e5f51ea1e271",
-    "x-runtime": "0.001974",
-    "vary": "Origin",
-    "CF-RAY": "a63ad46fcb35169e-SJC"
-   },
-   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
-   "body_len": 53
-  },
-  {
-   "label": "C_old_wallet_m_limits",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/wallet/m/limits",
-   "status": 200,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102359-6421cd641c5537b5035126ed",
-    "x-runtime": "0.002298",
-    "vary": "Origin",
-    "CF-RAY": "a63ad490d8cf1a79-SJC"
-   },
-   "body": "{\"btc\":\"1.62001287\",\"eth\":\"227.62816269\",\"usdt\":\"1997962.5666495\",\"link\":\"0.0\",\"doge\":\"0.0\",\"ltc\":\"0.0\"}",
-   "body_len": 104
-  },
-  {
-   "label": "C_old_info",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/info",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10235f-4567b1f307ae4511651692d4",
-    "x-runtime": "0.003143",
-    "vary": "Origin",
-    "CF-RAY": "a63ad4b20fc72734-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "C_old_deposit_address",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/deposit_address",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102364-7d3998236c330932623fe0a6",
-    "x-runtime": "0.003144",
-    "vary": "Origin",
-    "CF-RAY": "a63ad4d2ba4b169e-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "D_prod_withdraw_addresses",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/withdraw_addresses",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102369-56cbb7de30fa201c757e46ec",
-    "x-runtime": "0.002467",
-    "vary": "Origin",
-    "CF-RAY": "a63ad4f37bf22734-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "D_prod_withdrawals",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/withdrawals",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10236e-6314364f7075b0f94318d2ce",
-    "x-runtime": "0.003011",
-    "vary": "Origin",
-    "CF-RAY": "a63ad51469d0169e-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "D_prod_withdrawal_twd",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/withdrawal/twd",
-   "status": 404,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102374-015dbfbf436308a70bcdb078",
-    "x-runtime": "0.014716",
-    "vary": "Origin",
-    "CF-RAY": "a63ad5352c861a79-SJC"
-   },
-   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
-   "body_len": 53
-  },
-  {
-   "label": "D_prod_deposit_address",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/deposit_address",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102379-49400cc37b4614042928115e",
-    "x-runtime": "0.003059",
-    "vary": "Origin",
-    "CF-RAY": "a63ad556284e2734-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "D_prod_order",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/order",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10237f-674809076b4f89b7214465cd",
-    "x-runtime": "0.006262",
-    "vary": "Origin",
-    "CF-RAY": "a63ad57a0f9a15a0-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "D_prod_wallet_spot_accounts",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/wallet/spot/accounts",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102384-07d9f7a03c61025313483f44",
-    "x-runtime": "0.002610",
-    "vary": "Origin",
-    "CF-RAY": "a63ad59afde9169e-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "D_prod_fund_transactions_deposits",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/fund_transactions/deposits",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10238a-527dfab84fdb2a9f7513fe23",
-    "x-runtime": "0.003253",
-    "vary": "Origin",
-    "CF-RAY": "a63ad5bbb8c01a79-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "D_prod_internal_transfers",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/v3/internal_transfers",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10238f-68f8d520308be68f016f9972",
-    "x-runtime": "0.007306",
-    "vary": "Origin",
-    "CF-RAY": "a63ad5df9adb169e-SJC"
-   },
-   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
-   "body_len": 72
-  },
-  {
-   "label": "E_prod_timestamp",
+   "label": "G_old_timestamp",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/timestamp",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b102394-04b73609043ba84f314e13b8",
-    "x-runtime": "0.013302",
+    "x-request-id": "1-6b10245e-63bb5177156e7d6b784b37bf",
+    "x-runtime": "0.022466",
     "vary": "Origin",
-    "CF-RAY": "a63ad60048611a79-SJC"
+    "CF-RAY": "a63adaebf9e6aaac-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_stag_timestamp",
+   "label": "G_stag_timestamp",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/timestamp",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b102399-284b99db0365905e0700824d",
-    "x-runtime": "0.017211",
+    "x-request-id": "1-6b102460-4c9f312654ec27863c83a875",
+    "x-runtime": "0.015123",
     "vary": "Origin",
-    "CF-RAY": "a63ad620f8112734-SJC"
+    "CF-RAY": "a63adafa99f0f90b-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_prod_limits",
+   "label": "G_dev_timestamp",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/timestamp",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102462-4cc3659c2fee020d06c497af",
+    "x-runtime": "0.015314",
+    "vary": "Origin",
+    "CF-RAY": "a63adb090d272796-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_old_limits",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/limits",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b10239f-67144dd1014d999424e0c7ac",
-    "x-runtime": "0.015029",
+    "x-request-id": "1-6b102465-1e55f59f27620f5c3a441947",
+    "x-runtime": "0.013348",
     "vary": "Origin",
-    "CF-RAY": "a63ad6419f6615a0-SJC"
+    "CF-RAY": "a63adb17aff08290-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_stag_limits",
+   "label": "G_stag_limits",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/limits",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023a4-49166680297fb3ac42f643cc",
-    "x-runtime": "0.015049",
+    "x-request-id": "1-6b102467-4a07df425f8c97a86d499154",
+    "x-runtime": "0.023291",
     "vary": "Origin",
-    "CF-RAY": "a63ad662ec122734-SJC"
+    "CF-RAY": "a63adb271f04f90b-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_prod_v3_ekyc_status",
+   "label": "G_dev_limits",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/limits",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10246a-192945cf09a11cd1126eac1e",
+    "x-runtime": "0.019547",
+    "vary": "Origin",
+    "CF-RAY": "a63adb35df102796-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_old_v3_ekyc_status",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/v3/ekyc/status",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023a9-648fbce34a6b64ed056fc318",
-    "x-runtime": "0.014654",
+    "x-request-id": "1-6b10246c-38cd6aba6722cf7c7d098025",
+    "x-runtime": "0.016938",
     "vary": "Origin",
-    "CF-RAY": "a63ad6840a1115a0-SJC"
+    "CF-RAY": "a63adb446e06aaac-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_stag_v3_ekyc_status",
+   "label": "G_stag_v3_ekyc_status",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/v3/ekyc/status",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023ae-1d10772466d064a955ed75f2",
-    "x-runtime": "0.015921",
+    "x-request-id": "1-6b10246e-393b3b02651fdf646219962c",
+    "x-runtime": "0.015298",
     "vary": "Origin",
-    "CF-RAY": "a63ad6a4ec8c2734-SJC"
+    "CF-RAY": "a63adb52ed9b391b-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_prod_app_version",
+   "label": "G_dev_v3_ekyc_status",
    "method": "GET",
-   "url": "https://max-api.maicoin.com/api/mobile/app_version",
+   "url": "https://max-api.maicoin.com/api/mobile/v3/ekyc/status",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023b4-7d4e064754fca57d2101d453",
-    "x-runtime": "0.012745",
+    "x-request-id": "1-6b102471-5e0b0fd85f80b9c63ab4961c",
+    "x-runtime": "0.019298",
     "vary": "Origin",
-    "CF-RAY": "a63ad6c5af41169e-SJC"
+    "CF-RAY": "a63adb616b79f90b-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_stag_app_version",
+   "label": "G_old_members_current_two_factor_type",
    "method": "GET",
-   "url": "https://max-api.maicoin.com/api/mobile/app_version",
+   "url": "https://max-api.maicoin.com/api/mobile/members/current_two_factor_type",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102473-4ae8c41225dfd16f5cfdda60",
+    "x-runtime": "0.002275",
+    "vary": "Origin",
+    "CF-RAY": "a63adb6feb68aaac-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_stag_members_current_two_factor_type",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/members/current_two_factor_type",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102475-078a80aa11891d720f573e3e",
+    "x-runtime": "0.001958",
+    "vary": "Origin",
+    "CF-RAY": "a63adb7e8ff2391b-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_dev_members_current_two_factor_type",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/members/current_two_factor_type",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102478-330c51cd15250702521cbfee",
+    "x-runtime": "0.011039",
+    "vary": "Origin",
+    "CF-RAY": "a63adb8d1ec4f90b-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_old_member_current_two_factor_type",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/member/current_two_factor_type",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10247b-0cae6f093e85b9df08612cb3",
+    "x-runtime": "0.002865",
+    "vary": "Origin",
+    "CF-RAY": "a63adb9fff13aaac-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_stag_member_current_two_factor_type",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/member/current_two_factor_type",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10247e-32cbef0c767e1f9e4b62cea0",
+    "x-runtime": "0.002659",
+    "vary": "Origin",
+    "CF-RAY": "a63adbae89ce391b-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_dev_member_current_two_factor_type",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/member/current_two_factor_type",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102480-24e2eefb7edd86aa2bafcd66",
+    "x-runtime": "0.002328",
+    "vary": "Origin",
+    "CF-RAY": "a63adbc13bebf90b-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_old_contacts",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/contacts",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023ba-4705a7dd47b0e34a7284de76",
-    "x-runtime": "0.014142",
+    "x-request-id": "1-6b102482-3f568939081e56a952db1a2e",
+    "x-runtime": "0.019165",
     "vary": "Origin",
-    "CF-RAY": "a63ad6e6fcf02734-SJC"
+    "CF-RAY": "a63adbcf78c5aaac-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_prod_currencies",
+   "label": "G_stag_contacts",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/contacts",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102484-294617c85f123dea77313e00",
+    "x-runtime": "0.021902",
+    "vary": "Origin",
+    "CF-RAY": "a63adbddeaf1391b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_dev_contacts",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/contacts",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102487-06adc99e5ca2a9043d196f07",
+    "x-runtime": "0.050936",
+    "vary": "Origin",
+    "CF-RAY": "a63adbec7ebbf90b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_old_deposit_addresses",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/deposit_addresses",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10248a-7eb5314f6d04a1835b865823",
+    "x-runtime": "0.024262",
+    "vary": "Origin",
+    "CF-RAY": "a63adbfb388a2796-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_stag_deposit_addresses",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/deposit_addresses",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10248c-6ed6fb114d58940d23b8b542",
+    "x-runtime": "0.017075",
+    "vary": "Origin",
+    "CF-RAY": "a63adc0e49f28290-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_dev_deposit_addresses",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/deposit_addresses",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10248e-29ec204126def7da5962d7f7",
+    "x-runtime": "0.022479",
+    "vary": "Origin",
+    "CF-RAY": "a63adc1ccf55aaac-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_old_api_tokens",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/api_tokens",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102491-03fedf434b2b51ea3bb04599",
+    "x-runtime": "0.013952",
+    "vary": "Origin",
+    "CF-RAY": "a63adc2b78dff90b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_stag_api_tokens",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/api_tokens",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102493-2b760f7b43cc367732e1665b",
+    "x-runtime": "0.016245",
+    "vary": "Origin",
+    "CF-RAY": "a63adc39ee05391b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_dev_api_tokens",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/api_tokens",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102495-27d91c9a7917a68c22d9ce74",
+    "x-runtime": "0.013664",
+    "vary": "Origin",
+    "CF-RAY": "a63adc489a30aaac-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_old_user_withdrawal_verify",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/user/withdrawal/verify",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b102498-2d378f6740ce71ea3dc214bb",
+    "x-runtime": "0.002767",
+    "vary": "Origin",
+    "CF-RAY": "a63adc571facd68b-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_stag_user_withdrawal_verify",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/user/withdrawal/verify",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10249a-0a7bb70c590efc1f267e8b3b",
+    "x-runtime": "0.003730",
+    "vary": "Origin",
+    "CF-RAY": "a63adc656e17f90b-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_dev_user_withdrawal_verify",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/user/withdrawal/verify",
+   "status": 404,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10249c-7c8379fd4a29764374711228",
+    "x-runtime": "0.002275",
+    "vary": "Origin",
+    "CF-RAY": "a63adc73ccd4aaac-IAD"
+   },
+   "body": "{\"error\":{\"code\":404,\"message\":\"Resource not found\"}}",
+   "body_len": 53
+  },
+  {
+   "label": "G_old_members_profile",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/members/profile",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b10249f-7d5710f80cc4f4e342b8dfa8",
+    "x-runtime": "0.019813",
+    "vary": "Origin",
+    "CF-RAY": "a63adc821e872796-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_stag_members_profile",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/members/profile",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024a1-7509ac65236b157324097438",
+    "x-runtime": "0.018876",
+    "vary": "Origin",
+    "CF-RAY": "a63adc91db3ef90b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "G_dev_members_profile",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/members/profile",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024a4-2d4f03ef0081d4c513413558",
+    "x-runtime": "0.015130",
+    "vary": "Origin",
+    "CF-RAY": "a63adca03987aaac-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_tickers_q",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/tickers?markets[]=btcusdt&markets[]=btctwd",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024a6-40ec129168996e42186b1ad0",
+    "x-runtime": "0.003161",
+    "vary": "Origin",
+    "CF-RAY": "a63adcae9f85391b-IAD"
+   },
+   "body": "[{\"market\":\"btcusdt\",\"at\":1796220070,\"buy\":\"59866.42\",\"buy_vol\":\"0.021712\",\"sell\":\"59879.28\",\"sell_vol\":\"0.020026\",\"open\":\"60526.31\",\"low\":\"59550.65\",\"high\":\"61300.0\",\"last\":\"59864.53\",\"vol\":\"11.4084\",\"vol_in_btc\":\"11.4084\",\"vol_in_quote\":\"682918.3340585074457013024\"},{\"market\":\"btctwd\",\"at\":1796220070,\"buy\":\"1978469.4\",\"buy_vol\":\"0.03340292\",\"sell\":\"1978469.5\",\"sell_vol\":\"0.00050544\",\"open\":\"1995148.5\",\"low\":\"1965949.3\",\"high\":\"2022619.6\",\"last\":\"1977505.5\",\"vol\":\"20.9317\",\"vol_in_btc\":\"20.9317\",\"vol_in_quote\":\"41265974.223244908234\"}]",
+   "body_len": 542
+  },
+  {
+   "label": "H_tickers_q_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/tickers?markets[]=btcusdt&markets[]=btctwd",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024a8-42a65bca2d637aba408dd69c",
+    "x-runtime": "0.003125",
+    "vary": "Origin",
+    "CF-RAY": "a63adcbcfce0d68b-IAD"
+   },
+   "body": "[{\"market\":\"btcusdt\",\"at\":1796220072,\"buy\":\"59862.92\",\"buy_vol\":\"0.021714\",\"sell\":\"59876.68\",\"sell_vol\":\"0.020027\",\"open\":\"60526.31\",\"low\":\"59550.65\",\"high\":\"61300.0\",\"last\":\"59864.53\",\"vol\":\"11.4084\",\"vol_in_btc\":\"11.4084\",\"vol_in_quote\":\"682918.3340585074457013024\"},{\"market\":\"btctwd\",\"at\":1796220072,\"buy\":\"1978336.3\",\"buy_vol\":\"0.03340538\",\"sell\":\"1978469.5\",\"sell_vol\":\"0.00050544\",\"open\":\"1995148.5\",\"low\":\"1965949.3\",\"high\":\"2022619.6\",\"last\":\"1977505.5\",\"vol\":\"20.9317\",\"vol_in_btc\":\"20.9317\",\"vol_in_quote\":\"41265974.223244908234\"}]",
+   "body_len": 542
+  },
+  {
+   "label": "H_ticker_one",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/ticker?market=btcusdt",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024aa-15c2dd30171e41f428d95eed",
+    "x-runtime": "0.003246",
+    "vary": "Origin",
+    "CF-RAY": "a63adccb5a9cf90b-IAD"
+   },
+   "body": "{\"market\":\"btcusdt\",\"at\":1796220074,\"buy\":\"59861.22\",\"buy_vol\":\"0.021714\",\"sell\":\"59874.08\",\"sell_vol\":\"0.020027\",\"open\":\"60526.31\",\"low\":\"59550.65\",\"high\":\"61300.0\",\"last\":\"59864.53\",\"vol\":\"11.4084\",\"vol_in_btc\":\"11.4084\",\"vol_in_quote\":\"682918.3340585074457013024\"}",
+   "body_len": 267
+  },
+  {
+   "label": "H_ticker_one_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/ticker?market=btcusdt",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024ad-3670ee061d32c25079344cb7",
+    "x-runtime": "0.003962",
+    "vary": "Origin",
+    "CF-RAY": "a63adcd99e61aaac-IAD"
+   },
+   "body": "{\"market\":\"btcusdt\",\"at\":1796220077,\"buy\":\"59853.92\",\"buy_vol\":\"0.021717\",\"sell\":\"59865.88\",\"sell_vol\":\"0.035049\",\"open\":\"60526.31\",\"low\":\"59550.65\",\"high\":\"61300.0\",\"last\":\"59864.53\",\"vol\":\"11.4084\",\"vol_in_btc\":\"11.4084\",\"vol_in_quote\":\"682918.3340585074457013024\"}",
+   "body_len": 267
+  },
+  {
+   "label": "H_depth",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/depth?market=btcusdt&limit=5",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024b0-5ff5b25d466c0e8114d8cce5",
+    "x-runtime": "0.003588",
+    "vary": "Origin",
+    "CF-RAY": "a63adcec5e382796-IAD"
+   },
+   "body": "{\"timestamp\":1796220080,\"last_update_version\":1795555378319,\"last_update_id\":13243356,\"asks\":[[\"59868.28\",\"0.031465\"],[\"59868.07\",\"0.02444\"],[\"59867.28\",\"0.020028\"],[\"59867.08\",\"0.020028\"],[\"59865.88\",\"0.035049\"]],\"bids\":[[\"59851.52\",\"0.026729\"],[\"59850.93\",\"0.0284\"],[\"59848.93\",\"0.0284\"],[\"59848.73\",\"0.033412\"],[\"59843.13\",\"0.348591\"]]}",
+   "body_len": 339
+  },
+  {
+   "label": "H_depth_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/depth?market=btcusdt&limit=5",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024b2-54ef1ba67a2509c5610e5585",
+    "x-runtime": "0.004134",
+    "vary": "Origin",
+    "CF-RAY": "a63adcfaeae1391b-IAD"
+   },
+   "body": "{\"timestamp\":1796220082,\"last_update_version\":1795555378319,\"last_update_id\":13243398,\"asks\":[[\"59870.17\",\"0.02083\"],[\"59870.08\",\"0.01242\"],[\"59869.58\",\"0.019045\"],[\"59868.38\",\"0.020027\"],[\"59867.67\",\"0.035049\"]],\"bids\":[[\"59855.72\",\"0.021716\"],[\"59852.82\",\"0.053457\"],[\"59852.23\",\"0.028399\"],[\"59850.03\",\"0.033411\"],[\"59844.92\",\"0.348581\"]]}",
+   "body_len": 342
+  },
+  {
+   "label": "H_trades",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/trades?market=btcusdt&limit=5",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024b4-4b6c469e4c4abe9b757c7c2b",
+    "x-runtime": "0.009531",
+    "vary": "Origin",
+    "CF-RAY": "a63add0938b3aaac-IAD"
+   },
+   "body": "[{\"id\":157992618,\"price\":\"59864.53\",\"volume\":\"0.020011\",\"funds\":\"1197.94910983\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796219864226},{\"id\":157992617,\"price\":\"59867.32\",\"volume\":\"0.026722\",\"funds\":\"1599.77452504\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796219864202},{\"id\":157992538,\"price\":\"59794.87\",\"volume\":\"0.001008\",\"funds\":\"60.27322896\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796219374378},{\"id\":157992363,\"price\":\"59857.14\",\"volume\":\"0.000134\",\"funds\":\"8.02085676\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796218844643},{\"id\":157992362,\"price\":\"59857.14\",\"volume\":\"0.033002\",\"funds\":\"1975.40533428\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796218844596}]",
+   "body_len": 796
+  },
+  {
+   "label": "H_trades_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/trades?market=btcusdt&limit=5",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024b7-303433bb5d249a12424e5f3f",
+    "x-runtime": "0.013076",
+    "vary": "Origin",
+    "CF-RAY": "a63add179a40d68b-IAD"
+   },
+   "body": "[{\"id\":157992618,\"price\":\"59864.53\",\"volume\":\"0.020011\",\"funds\":\"1197.94910983\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796219864226},{\"id\":157992617,\"price\":\"59867.32\",\"volume\":\"0.026722\",\"funds\":\"1599.77452504\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796219864202},{\"id\":157992538,\"price\":\"59794.87\",\"volume\":\"0.001008\",\"funds\":\"60.27322896\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796219374378},{\"id\":157992363,\"price\":\"59857.14\",\"volume\":\"0.000134\",\"funds\":\"8.02085676\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796218844643},{\"id\":157992362,\"price\":\"59857.14\",\"volume\":\"0.033002\",\"funds\":\"1975.40533428\",\"market\":\"btcusdt\",\"side\":\"bid\",\"is_rpi_trade\":false,\"created_at\":1796218844596}]",
+   "body_len": 796
+  },
+  {
+   "label": "H_k",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/k?market=btcusdt&limit=3&period_min=1",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024b9-628fb9a84433d6197aec6227",
+    "x-runtime": "0.006655",
+    "vary": "Origin",
+    "CF-RAY": "a63add25eb79f90b-IAD"
+   },
+   "body": "[[1796219880,59864.53,59864.53,59864.53,59864.53,0],[1796219940,59864.53,59864.53,59864.53,59864.53,0],[1796220000,59864.53,59864.53,59864.53,59864.53,0]]",
+   "body_len": 154
+  },
+  {
+   "label": "H_k_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/k?market=btcusdt&limit=3&period_min=1",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024bb-733ccad66390d44f564ca74d",
+    "x-runtime": "0.006416",
+    "vary": "Origin",
+    "CF-RAY": "a63add342f6caaac-IAD"
+   },
+   "body": "[[1796219940,59864.53,59864.53,59864.53,59864.53,0],[1796220000,59864.53,59864.53,59864.53,59864.53,0],[1796220060,59864.53,59864.53,59864.53,59864.53,0]]",
+   "body_len": 154
+  },
+  {
+   "label": "H_rewards",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/rewards",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024be-095b958729fd06280f75615f",
+    "x-runtime": "0.003604",
+    "vary": "Origin",
+    "CF-RAY": "a63add427f742796-IAD"
+   },
+   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
+   "body_len": 72
+  },
+  {
+   "label": "H_rewards_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/rewards",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024c0-408c598e02c8da27178c5ec2",
+    "x-runtime": "0.002221",
+    "vary": "Origin",
+    "CF-RAY": "a63add552c91f90b-IAD"
+   },
+   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
+   "body_len": 72
+  },
+  {
+   "label": "H_convert",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/convert",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024c3-71fb0c4d6295a6755dc63257",
+    "x-runtime": "0.003181",
+    "vary": "Origin",
+    "CF-RAY": "a63add63ad0b8290-IAD"
+   },
+   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
+   "body_len": 72
+  },
+  {
+   "label": "H_convert_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/convert",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024c5-15c6f087041a9e812044b85b",
+    "x-runtime": "0.004306",
+    "vary": "Origin",
+    "CF-RAY": "a63add71fb3a2796-IAD"
+   },
+   "body": "{\"success\":false,\"error\":{\"code\":2001,\"message\":\"Authorization failed\"}}",
+   "body_len": 72
+  },
+  {
+   "label": "H_ts",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/timestamp",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024c7-479704867d053c202de059de",
+    "x-runtime": "0.001869",
+    "vary": "Origin",
+    "CF-RAY": "a63add806cf7f90b-IAD"
+   },
+   "body": "{\"timestamp\":1796220103}",
+   "body_len": 24
+  },
+  {
+   "label": "H_ts_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/timestamp",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024ca-7103465752d83dd53a5917bb",
+    "x-runtime": "0.001936",
+    "vary": "Origin",
+    "CF-RAY": "a63add8eaf60aaac-IAD"
+   },
+   "body": "{\"timestamp\":1796220106}",
+   "body_len": 24
+  },
+  {
+   "label": "H_index_prices",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/wallet/m/index_prices",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024cd-0b63e24b2c16ba36565c4df2",
+    "x-runtime": "0.002596",
+    "vary": "Origin",
+    "CF-RAY": "a63adda22d762796-IAD"
+   },
+   "body": "{\"ethbtc\":\"0.02805833\",\"ethusdt\":\"1679.52333333\",\"btcusdt\":\"59858.27666666\",\"dogeusdt\":\"0.0594685\",\"linkusdt\":\"8.9975\",\"ltcusdt\":\"42.8695\",\"usdttwd\":\"33.048\",\"dogetwd\":\"1.96531499\",\"linktwd\":\"297.34938\",\"btctwd\":\"1978196.32727978\",\"ethtwd\":\"55504.88711989\",\"ltctwd\":\"1416.751236\",\"twdusdt\":\"0.03025902\"}",
+   "body_len": 303
+  },
+  {
+   "label": "H_index_prices_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/wallet/m/index_prices",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024cf-61fadf9358e96b8b6bbcdf74",
+    "x-runtime": "0.003191",
+    "vary": "Origin",
+    "CF-RAY": "a63addb0c8b0391b-IAD"
+   },
+   "body": "{\"ethbtc\":\"0.02806422\",\"ethusdt\":\"1679.41666667\",\"btcusdt\":\"59841.91333333\",\"dogeusdt\":\"0.0593885\",\"linkusdt\":\"8.9894\",\"ltcusdt\":\"42.83453\",\"usdttwd\":\"33.04775\",\"dogetwd\":\"1.9626563\",\"linktwd\":\"297.07944385\",\"btctwd\":\"1977640.59136156\",\"ethtwd\":\"55500.94214594\",\"ltctwd\":\"1415.58483881\",\"twdusdt\":\"0.03025925\"}",
+   "body_len": 310
+  },
+  {
+   "label": "H_interest_rates",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/wallet/m/interest_rates",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024d1-09ee22f41f6dd0cc03750792",
+    "x-runtime": "0.008366",
+    "vary": "Origin",
+    "CF-RAY": "a63addbf1d57f90b-IAD"
+   },
+   "body": "{\"btc\":{\"hourly_interest_rate\":\"0.00000126\",\"next_hourly_interest_rate\":\"0.00000126\"},\"eth\":{\"hourly_interest_rate\":\"0.0000045\",\"next_hourly_interest_rate\":\"0.0000045\"},\"usdt\":{\"hourly_interest_rate\":\"0.0000182\",\"next_hourly_interest_rate\":\"0.0000182\"},\"link\":{\"hourly_interest_rate\":\"0.0001\",\"next_hourly_interest_rate\":\"0.0001\"},\"doge\":{\"hourly_interest_rate\":\"0.0001\",\"next_hourly_interest_rate\":\"0.0001\"},\"ltc\":{\"hourly_interest_rate\":\"0.0001\",\"next_hourly_interest_rate\":\"0.0001\"}}",
+   "body_len": 486
+  },
+  {
+   "label": "H_interest_rates_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/wallet/m/interest_rates",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024d4-28d866586566a6c9442b4606",
+    "x-runtime": "0.008933",
+    "vary": "Origin",
+    "CF-RAY": "a63addcd8abeaaac-IAD"
+   },
+   "body": "{\"btc\":{\"hourly_interest_rate\":\"0.00000126\",\"next_hourly_interest_rate\":\"0.00000126\"},\"eth\":{\"hourly_interest_rate\":\"0.0000045\",\"next_hourly_interest_rate\":\"0.0000045\"},\"usdt\":{\"hourly_interest_rate\":\"0.0000182\",\"next_hourly_interest_rate\":\"0.0000182\"},\"link\":{\"hourly_interest_rate\":\"0.0001\",\"next_hourly_interest_rate\":\"0.0001\"},\"doge\":{\"hourly_interest_rate\":\"0.0001\",\"next_hourly_interest_rate\":\"0.0001\"},\"ltc\":{\"hourly_interest_rate\":\"0.0001\",\"next_hourly_interest_rate\":\"0.0001\"}}",
+   "body_len": 486
+  },
+  {
+   "label": "H_m_limits",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/wallet/m/limits",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024d6-5a3da5e010cc4cb5403c9635",
+    "x-runtime": "0.002835",
+    "vary": "Origin",
+    "CF-RAY": "a63adddbfcf52796-IAD"
+   },
+   "body": "{\"btc\":\"1.62001287\",\"eth\":\"227.62816269\",\"usdt\":\"1997962.5666495\",\"link\":\"0.0\",\"doge\":\"0.0\",\"ltc\":\"0.0\"}",
+   "body_len": 104
+  },
+  {
+   "label": "H_m_limits_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/v3/wallet/m/limits",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024d8-7e2da6ee6bee00750c4cc11d",
+    "x-runtime": "0.002130",
+    "vary": "Origin",
+    "CF-RAY": "a63addea3ccdf90b-IAD"
+   },
+   "body": "{\"btc\":\"1.62001287\",\"eth\":\"227.62816269\",\"usdt\":\"1997962.5666495\",\"link\":\"0.0\",\"doge\":\"0.0\",\"ltc\":\"0.0\"}",
+   "body_len": 104
+  },
+  {
+   "label": "H_mob_ts",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/timestamp",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024db-689ae5757515be183fae5d5f",
+    "x-runtime": "0.012225",
+    "vary": "Origin",
+    "CF-RAY": "a63addf89946aaac-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_mob_ts_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/timestamp",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024dd-3ef087e84e617e1e7ffe226c",
+    "x-runtime": "0.015936",
+    "vary": "Origin",
+    "CF-RAY": "a63ade06fe03391b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_mob_markets",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/markets",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024df-13e246b03d87f49b1c3a8da2",
+    "x-runtime": "0.013733",
+    "vary": "Origin",
+    "CF-RAY": "a63ade156b7ef90b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_mob_markets_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/markets",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024e2-7424dd19682cf364207d4671",
+    "x-runtime": "0.015222",
+    "vary": "Origin",
+    "CF-RAY": "a63ade23eba8aaac-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_mob_tickers",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024e4-2299d4921382e38809dd76a5",
+    "x-runtime": "0.019867",
+    "vary": "Origin",
+    "CF-RAY": "a63ade322b9a2796-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_mob_tickers_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/tickers",
+   "status": 200,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "Vary": "Accept-Encoding",
+    "vary": "Accept-Encoding",
+    "x-request-id": "1-6b1024e4-1fbc326a1c17c073638ef81c",
+    "x-runtime": "0.018271",
+    "CF-RAY": "a63ade409c20391b-IAD"
+   },
+   "body": "{\"maxtwd\":{\"at\":1796220132,\"buy\":\"6.0857\",\"buy_vol\":\"123.28\",\"sell\":\"6.0909\",\"sell_vol\":\"323.04\",\"open\":\"5.9363\",\"low\":\"5.9363\",\"high\":\"6.0909\",\"last\":\"6.0857\",\"vol\":\"44042.47\",\"vol_in_btc\":\"0.135370834132563175\",\"vol_in_quote\":\"266748.0836053868\"},\"btctwd\":{\"at\":1796220132,\"buy\":\"1977827.4\",\"buy_vol\":\"0.03341397\",\"sell\":\"1978325.1\",\"sell_vol\":\"0.01867462\",\"open\":\"1992000.0\",\"low\":\"1965949.3\",\"high\":\"2022619.6\",\"last\":\"1977918.7\",\"vol\":\"20.811\",\"vol_in_btc\":\"20.811\",\"vol_in_quote\":\"41008053.19991030889\"},\"ethtwd\":{\"at\":1796220132,\"buy\":\"55479.5\",\"buy_vol\":\"0.017364\",\"sell\":\"55488.0\",\"sell_vol\":\"0.926715\",\"open\":\"55889.4\",\"low\":\"54478.7\",\"high\":\"56700.0\",\"last\":\"55500.2\",\"vol\":\"721.592\",\"vol_in_btc\":\"20.246577614868388484\",\"vol_in_quote\":\"39895859.49481700776\"},\"ltctwd\":{\"at\":1796220132,\"buy\":\"1410.5\",\"buy_vol\":\"35.1419\",\"sell\":\"1442.9\",\"sell_vol\":\"0.8777\",\"open\":\"1420.7\",\"low\":\"1408.0\",\"high\":\"1453.0\",\"last\":\"1443.0\",\"vol\":\"17.5156\",\"vol_in_btc\":\"0.01253529905490621744\",\"vol_in_quote\":\"24700.793355456288\"},\"bchtwd\":{\"at\":1796220132,\"buy\":\"7008.3\",\"buy_vol\":\"4.0\",\"sell\":\"7102.2\",\"sell_vol\":\"12.447063\",\"open\":\"7133.7\",\"low\":\"7018.7\",\"high\":\"7185.8\",\"last\":\"7018.7\",\"vol\":\"0.5884\",\"vol_in_btc\":\"0.00210306472950213936\",\"vol_in_quote\":\"4144.08679593858\"},\"usdttwd\":{\"at\":1796220132,\"buy\":\"33.047\",\"buy_vol\":\"51419.8\",\"sell\":\"33.048\",\"sell_vol\":\"100498.78\",\"open\":\"32.96\",\"low\":\"32.96\",\"high\":\"33.079\",\"last\":\"33.048\",\"vol\":\"5097361.44\",\"vol_in_btc\":\"85.1955954680195232\",\"vol_in_quote\":\"167877829.5785887344\"},\"ethbtc\":{\"at\":1796220132,\"buy\":\"0.028038\",\"buy_vol\":\"0.0077\",\"sell\":\"0.028088\",\"sell_vol\":\"0.0458\",\"open\":\"0.028057\",\"low\":\"0.027683\",\"high\":\"0.02809\",\"last\":\"0.028066\",\"vol\":\"7.1973\",\"vol_in_btc\":\"0.20194333233668368335\",\"vol_in_quote\":\"0.20194333233668368335\"},\"maxusdt\":{\"at\":1796220132,\"buy\":\"0.1835\",\"buy_vol\":\"494.7\",\"sell\":\"0.1847\",\"sell_vol\":\"1562.79\",\"open\":\"0.1808\",\"low\":\"0.1806\",\"high\":\"0.1849\",\"last\":\"0.1833\",\"vol\":\"37929.78\",\"vol_in_btc\":\"0.11658260667634245\",\"vol_in_quote\":\"6975.28646392865970375\"},\"btcusdt\":{\"at\":1796220132,\"buy\":\"59846.62\",\"buy_vol\":\"0.02172\",\"sell\":\"59859.77\",\"sell_vol\":\"0.033417\",\"open\":\"60430.55\",\"low\":\"59550.65\",\"high\":\"61300.0\",\"last\":\"59864.53\",\"vol\":\"11.3742\",\"vol_in_btc\":\"11.3742\",\"vol_in_quote\":\"680532.93333051836171352426\"},\"ethusdt\":{\"at\":1796220132,\"buy\":\"1678.49\",\"buy_vol\":\"1.19129\",\"sell\":\"1679.19\",\"sell_vol\":\"0.78358\",\"open\":\"1694.37\",\"low\":\"1650.63\",\"high\":\"1718.27\",\"last\":\"1677.4\",\"vol\":\"516.2995\",\"vol_in_btc\":\"14.48643818011804668025\",\"vol_in_quote\":\"866742.1241253854096383809\"},\"bchusdt\":{\"at\":1796220132,\"buy\":\"212.07\",\"buy_vol\":\"4.0\",\"sell\":\"215.51\",\"sell_vol\":\"27.85858\",\"open\":\"216.96\",\"low\":\"201.24\",\"high\":\"217.88\",\"last\":\"216.96\",\"vol\":\"0.0\",\"vol_in_btc\":\"0.0\",\"vol_in_quote\":\"0.0\"},\"ltcusdt\":{\"at\":1796220132,\"buy\":\"42.68\",\"buy_vol\":\"35.14195\",\"sell\":\"44.49\",\"sell_vol\":\"4.48021\",\"open\":\"43.25\",\"low\":\"41.56\",\"high\":\"44.49\",\"last\":\"44.48\",\"vol\":\"40.0196\",\"vol_in_btc\":\"0.02864062059294142704\",\"vol_in_quote\":\"1713.6049607463983724846\"},\"xrptwd\":{\"at\":1796220132,\"buy\":\"31.081\",\"buy_vol\":\"2126.08\",\"sell\":\"31.094\",\"sell_vol\":\"32.16\",\"open\":\"31.323\",\"low\":\"31.0\",\"high\":\"31.762\",\"last\":\"31.029\",\"vol\":\"11470.1\",\"vol_in_btc\":\"0.18026242856855316\",\"vol_in_quote\":\"355206.922333746\"},\"xrpusdt\":{\"at\":1796220132,\"buy\":\"0.93863\",\"buy_vol\":\"16560.53\",\"sell\":\"0.94291\",\"sell_vol\":\"10290.82\",\"open\":\"0.95358\",\"low\":\"0.9375\",\"high\":\"0.96201\",\"last\":\"0.94031\",\"vol\":\"39184.68\",\"vol_in_btc\":\"0.615820749555942288\",\"vol_in_quote\":\"36845.343065999595186912\"},\"usdctwd\":{\"at\":1796220132,\"buy\":\"33.075\",\"buy_vol\":\"4666.71\",\"sell\":\"33.105\",\"sell_vol\":\"332.52\",\"open\":\"33.031\",\"low\":\"32.983\",\"high\":\"33.106\",\"last\":\"33.074\",\"vol\":\"102902.71\",\"vol_in_btc\":\"1.721809929876221624\",\"vol_in_quote\":\"3392824.6218161304\"},\"linktwd\":{\"at\":1796220132,\"buy\":\"296.58\",\"buy_vol\":\"380.97\",\"sell\":\"299.96\",\"sell_vol\":\"4.0\",\"open\":\"303.01\",\"low\":\"293.07\",\"high\":\"303.27\",\"last\":\"296.58\",\"vol\":\"485.31\",\"vol_in_btc\":\"0.072919776893402124",
+   "body_len": 22177
+  },
+  {
+   "label": "H_mob_cur",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/currencies",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023bf-141325f769f97db43ab94ff4",
-    "x-runtime": "0.014760",
+    "x-request-id": "1-6b1024e8-39f66a2d5a1f41d63f10f53b",
+    "x-runtime": "0.012846",
     "vary": "Origin",
-    "CF-RAY": "a63ad70badb3169e-SJC"
+    "CF-RAY": "a63ade4d8b93aaac-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_stag_currencies",
+   "label": "H_mob_cur_prod",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/currencies",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023c5-4729ed3b4390b5d331c14212",
-    "x-runtime": "0.017619",
+    "x-request-id": "1-6b1024ea-7640610c0495de2a77af523b",
+    "x-runtime": "0.014756",
     "vary": "Origin",
-    "CF-RAY": "a63ad72cdd8a1a79-SJC"
+    "CF-RAY": "a63ade5beca7d68b-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_prod_countries",
+   "label": "H_mob_banks",
    "method": "GET",
-   "url": "https://max-api.maicoin.com/api/mobile/countries",
+   "url": "https://max-api.maicoin.com/api/mobile/banks",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023ca-5b6766215da73a9d65c68f0c",
-    "x-runtime": "0.023987",
+    "x-request-id": "1-6b1024ed-3213e98d7da717ff3af82409",
+    "x-runtime": "0.013902",
     "vary": "Origin",
-    "CF-RAY": "a63ad751bbc9169e-SJC"
+    "CF-RAY": "a63ade6a3cbcf90b-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_stag_countries",
+   "label": "H_mob_banks_prod",
    "method": "GET",
-   "url": "https://max-api.maicoin.com/api/mobile/countries",
+   "url": "https://max-api.maicoin.com/api/mobile/banks",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023d0-44bc98c73e7c6261487fbf86",
-    "x-runtime": "0.015271",
+    "x-request-id": "1-6b1024ef-16ba345527c5b92a11b86529",
+    "x-runtime": "0.026576",
     "vary": "Origin",
-    "CF-RAY": "a63ad77349cf1a79-SJC"
+    "CF-RAY": "a63ade788fbbaaac-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_prod_announcements",
+   "label": "H_mob_features",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/global_settings/features",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024f1-71d01f1135753e25041c3ba0",
+    "x-runtime": "0.013689",
+    "vary": "Origin",
+    "CF-RAY": "a63ade870c28391b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_mob_features_prod",
+   "method": "GET",
+   "url": "https://max-api.maicoin.com/api/mobile/global_settings/features",
+   "status": 401,
+   "headers": {
+    "Content-Type": "application/json",
+    "Server": "cloudflare",
+    "x-request-id": "1-6b1024f4-1cf0fe020b6771a10806862f",
+    "x-runtime": "0.016017",
+    "vary": "Origin",
+    "CF-RAY": "a63ade957a2fd68b-IAD"
+   },
+   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
+   "body_len": 54
+  },
+  {
+   "label": "H_mob_ann",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/announcements",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023d5-69b69d1a7adaae9b57f4fce9",
-    "x-runtime": "0.019591",
+    "x-request-id": "1-6b1024f6-7924daa245094c275e50ef13",
+    "x-runtime": "0.013476",
     "vary": "Origin",
-    "CF-RAY": "a63ad79488b5169e-SJC"
+    "CF-RAY": "a63adea3db13aaac-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
   },
   {
-   "label": "E_stag_announcements",
+   "label": "H_mob_ann_prod",
    "method": "GET",
    "url": "https://max-api.maicoin.com/api/mobile/announcements",
    "status": 401,
    "headers": {
     "Content-Type": "application/json",
     "Server": "cloudflare",
-    "x-request-id": "1-6b1023da-3f1112344593e8aa294db3b4",
-    "x-runtime": "0.014767",
+    "x-request-id": "1-6b1024f8-73389d18224481634a60e4f4",
+    "x-runtime": "0.014695",
     "vary": "Origin",
-    "CF-RAY": "a63ad7b5af852734-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "E_prod_depth",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/mobile/depth",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1023df-50bb96227e1fb9852f9282d9",
-    "x-runtime": "0.038690",
-    "vary": "Origin",
-    "CF-RAY": "a63ad7d6bc5a15a0-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "E_stag_depth",
-   "method": "GET",
-   "url": "https://max-api.maicoin.com/api/mobile/depth",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1023e5-13eac1c0131c649075149738",
-    "x-runtime": "0.012753",
-    "vary": "Origin",
-    "CF-RAY": "a63ad7f7ac36169e-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_members_signin",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/members/signin",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1023ea-740ba9a9510f1f9d508e64bc",
-    "x-runtime": "0.029647",
-    "vary": "Origin",
-    "CF-RAY": "a63ad8186ebf2734-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_signup",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/signup",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1023ef-356af6f071a2bff65fc07f30",
-    "x-runtime": "0.014995",
-    "vary": "Origin",
-    "CF-RAY": "a63ad8395ec415a0-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_signup_check",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/signup/check",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1023f4-2d6d202557f0c8ed0ab4e191",
-    "x-runtime": "0.018762",
-    "vary": "Origin",
-    "CF-RAY": "a63ad85a2823169e-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_password_test",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/password/test",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1023fa-73cd34664a2e7a307728da65",
-    "x-runtime": "0.017652",
-    "vary": "Origin",
-    "CF-RAY": "a63ad87adc111a79-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_password_otp_challenge",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/password/otp/challenge",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b1023ff-649e6c4a04317ff514ab5635",
-    "x-runtime": "0.013311",
-    "vary": "Origin",
-    "CF-RAY": "a63ad89bae7e2734-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_otp_challenge",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/otp/challenge",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b102405-4fc1d7586dc2c48b51b5e100",
-    "x-runtime": "0.015240",
-    "vary": "Origin",
-    "CF-RAY": "a63ad8bf9a88169e-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_members_two_factor_sms_send",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/members/two_factor/sms/send",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10240a-606765b1588905f314296818",
-    "x-runtime": "0.015822",
-    "vary": "Origin",
-    "CF-RAY": "a63ad8e02d842734-SJC"
-   },
-   "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
-   "body_len": 54
-  },
-  {
-   "label": "F_prod_unlock_verify",
-   "method": "POST",
-   "url": "https://max-api.maicoin.com/api/mobile/unlock/verify",
-   "status": 401,
-   "headers": {
-    "Content-Type": "application/json",
-    "Server": "cloudflare",
-    "x-request-id": "1-6b10240f-0571e7b8324e598b48e1d328",
-    "x-runtime": "0.014696",
-    "vary": "Origin",
-    "CF-RAY": "a63ad900dbb2169e-SJC"
+    "CF-RAY": "a63adeb23c2bf90b-IAD"
    },
    "body": "{\"success\":false,\"code\":101,\"errors\":[\"unauthorized\"]}",
    "body_len": 54
